@@ -17,7 +17,7 @@ class HSBCHomePage {
         cy.title().should("eq", expectedTitle);
     }
 
-    clickloginButton() {
+    clickLoginButton() {
         this.getLoginButton().click({ force: true });
     }
 
