@@ -257,7 +257,7 @@ Add convenient script shortcuts in `package.json` to make running tests easier:
 ### Step 10: Run the Project
 - **Headed / UI Runner Mode:**
   ```bash
-  npm run cy:open
+  npx cypress run --headed --spec cypress/e2e/hsbcLoginTest.cy.js
   ```
 - **Headless / CLI Runner Mode:**
   ```bash
